@@ -7,7 +7,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, HRFlowable, ListFlowable, ListItem, KeepTogether
 
 OUT = Path(__file__).resolve().parent / "Timothy_Kerre_CV.pdf"
-LINKEDIN = ""          # e.g. "linkedin.com/in/your-handle"  (leave empty to hide)
+LINKEDIN = "https://www.linkedin.com/in/kerre-timothy-958256393"        
 GREEN = colors.HexColor("#14463A")
 name = ParagraphStyle("n", fontName="Helvetica-Bold", fontSize=20, leading=26, textColor=GREEN, spaceAfter=2)
 contact = ParagraphStyle("c", fontName="Helvetica", fontSize=9, textColor=colors.HexColor("#444444"), spaceAfter=3)
